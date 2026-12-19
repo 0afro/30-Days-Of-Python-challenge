@@ -17,4 +17,8 @@ def multiply_two(x, y):
     product = x*y
     return product
 print(multiply_two(9, 5))
-        
+
+def greet():
+    pass
+    
+print(greet())
